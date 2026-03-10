@@ -1,5 +1,9 @@
 .ipynb_checkpoints
 .virtual_documents
 anaconda_projects
+
 *.zip
 *xlsx
+
+**.idea/
+**__pycache__/
